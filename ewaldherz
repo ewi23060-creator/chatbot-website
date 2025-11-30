@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatbot Lösungen für kleine Unternehmen</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f8f9fb;
+            color: #222;
+        }
+        header {
+            padding: 60px 20px;
+            text-align: center;
+            background: #ffffff;
+        }
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 26px;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .cta-button {
+            background: #007bff;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .services {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Intelligente Chatbots für kleine Unternehmen</h1>
+    <p>Automatisiere Kundenanfragen, buche Termine und gewinne neue Leads – ganz automatisch.</p>
+    <a href="#kontakt" class="cta-button">Kontakt aufnehmen</a>
+</header>
+
+<section>
+    <h2>Was ich für dich mache</h2>
+    <div class="services">
+        <p>💬 Website-Chatbot: Beantwortet Kundenfragen rund um die Uhr.</p>
+        <p>📅 Terminbuchung: Automatische Aufnahme von Terminanfragen.</p>
+        <p>❓ FAQ-Automatisierung: Öffnungszeiten, Preise uvm.</p>
+        <p>🤖 GPT-Integration (optional): Natürlich klingende KI-Antworten.</p>
+        <p>📊 Lead-Speicherung: Automatisch in Google Sheets oder CRM.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Demo</h2>
+    <p>Teste den Chatbot unten rechts – er ist jetzt live integriert.</p>
+</section>
+
+<section id="kontakt">
+    <h2>Kontakt</h2>
+    <p>Möchtest du einen Chatbot für dein Unternehmen? Schreibe mir:</p>
+    <p><strong>E-Mail:</strong> deine.email@example.com</p>
+</section>
+
+<footer>
+    © 2025 – Dein Chatbot Service
+</footer>
+
+<!-- 👉 HIER kommt später dein Tidio-Code rein -->
+<!-- <script src="//code.tidio.co/DEINCODE.js" async></script> -->
+
+</body>
+</html>
